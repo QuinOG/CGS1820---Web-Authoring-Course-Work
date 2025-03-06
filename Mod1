@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1 Assignment</title>
+</head>
+<body>
+    <h1>The first line is to use h1 as its element</h1>
+    <h2>The second line is to use h2 as its element</h2>
+    <h3>The third line is to use h3 as its element</h3>
+    <p>The last four lines are to use p elements.</p>
+    <p style="text-align: center;">The fifth line is to be centered on the page</p>
+    <p style="color: red;">The sixth line is to have red text</p>
+    <p style="color: green;">The seventh line is to have green text</p>
+</body>
+</html>
