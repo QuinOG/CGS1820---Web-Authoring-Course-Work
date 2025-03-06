@@ -1,0 +1,70 @@
+/*Stylesheet for Semantic Layers*/
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #7A2929;
+    background: #fffff3;
+}
+.main-container {
+    margin: 1em auto;
+    border-radius: .5em;
+    max-width: 122em;
+    border: 1px solid black;
+    padding: 1em;
+    background: #f9f4de;
+}
+.story {
+    margin-bottom: 1em;
+    padding: 1em;
+    max-width: 122em;
+    min-height: 61em;
+}
+@media (min-width: 80em) {
+    .main-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    .story {
+        width: 45%;
+        margin-bottom: 0;
+        padding: 1em;
+        max-width: 122em;
+    }
+}
+h1 {
+    font-family: forte, Harrington, fantasy;
+    font-size: 2.5em;
+    text-align: center;
+    color: black;
+}
+h2 {
+    text-align: center;
+    font-size: 1.5em;
+}
+section {
+    margin: .5em auto;
+    border: 1px solid black;
+    padding: 2em;
+    background: #fff3f3;
+}
+p {
+    font-size: 1.2em;
+    line-height: 1.3;
+    padding: .25em;
+}
+img {
+    float: left;
+    width: 33%;
+    height: auto;
+    margin-right: 1em;
+    margin-bottom: .5em;
+}
+cite {
+    clear: both;
+    display: block;
+    margin-left: 3em;
+}
+footer {
+    text-align: center;
+    font-size: .9em;
+}

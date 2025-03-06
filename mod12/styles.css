@@ -1,0 +1,10 @@
+.hidden {
+    display: none;
+}
+
+@media (min-width: 650px) {
+    .form1-container, .form2-container, .form3-container, .form4-container {
+        float: left;
+        margin: .5em;
+    }
+}

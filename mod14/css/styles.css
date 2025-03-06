@@ -1,0 +1,90 @@
+@charset "utf-8";
+/* CSS Document */
+
+html {
+    height: 100%;
+}
+
+body {
+    height: calc(100% - 1em);
+}
+
+main {
+    display: block;
+    height: 100%;
+    min-width: 700px;
+    max-width: 1000px;
+    margin: 0 auto;
+    border: 3px double black;
+    border-radius: .5em;
+    background-image: url(../images/trebleclef.png);
+    background-position: center 98%;
+    background-size: 60%;
+}
+
+h1 {
+    font-family: constantia, "lucid bright";
+    font-size: 3.5em;
+    margin: .75em auto;
+    text-align: center;
+    text-shadow: 5px 3px 10px #db940a, 5px 3px 10px #db940a;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+nav>a, nav>div {
+    width: calc(20%-2px);
+    background: #fcd68c;
+    border-right: 1px solid black;
+    border-left: 1px solid #ccc;
+    border-bottom: 1px solid black;
+    border-top: 1px solid #ccc;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+}
+
+div p {
+    font-size: 1.25em;
+    margin: .5em;
+}
+
+nav>a:last-child {
+    border-right: 1px solid #fcd68c;
+}
+
+a:link {
+    color: #b1411c;
+    font-weight: 700;
+}
+
+a:visited {
+    color: #b1891c;
+    font-weight: 700;
+}
+
+a:hover {
+    color: #1c8bb0;
+    font-weight: 700;
+}
+
+nav>div:hover, nav>a:hover {
+    background-color: #f3bf5b;
+}
+
+section {
+    margin: 2em auto;
+    width: 124px;
+    height: 130px;
+    padding: 10px;
+    border: thick solid #b3401e;
+    background-color: #b3401e33;
+    border-radius: 1em;
+}
+
+#instzero, #instone, #insttwo, #instthree {
+    display: none;
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 12: Forms</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <div class="main-container">
+    <form method="post" action="results.php">
+
+    <div class="form1-container">
+        <fieldset class="form1">
+        <legend>User Info</legend>
+            <p><label for="name" class="hidden">Full Name</label>
+            <input name="name" type="text" placeholder="Name"></p>
+
+            <p><label for="date" class="hidden">Today's Date</label>
+            <input name="date" type="date" placeholder="Date"></p>
+
+            <p><label for="password" class="hidden">Password</label>
+            <input name="password" type="password" placeholder="Password"></p>
+
+            <p><label for="telephone" class="hidden">Telephone Number</label>
+            <input name="telephone" type="number" placeholder="Telephone"></p>
+
+            <p><label for="email" class="hidden">Email Address</label>
+            <input name="email" type="email" placeholder="Email"></p>
+
+            <p><label for="contact">Preferred Contact Method:</label></p>
+            <p><input name="contact" list="contactmethods" placeholder="Call">
+            <datalist id="contactmethods">
+                <option value="Call"></option>
+                <option value="Text"></option>
+                <option value="Email"></option>
+                <option value="Fax"></option>
+            </datalist></p>
+        </fieldset>
+    </div>
+
+    <div class="form2-container">
+        <fieldset>
+        <legend>Ethnicity</legend>
+
+            <p><input type="radio" id="Caucasian" name="ethnicity" value="Caucasian">
+            <label for="Caucasian">Caucasian</label></p>
+
+            <p><input type="radio" id="African American" name="ethnicity" value="African American">
+            <label for="African American">African American</label></p>
+
+            <p><input type="radio" id="Asian" name="ethnicity" value="Asian">
+            <label for="Asian">Asian</label></p>
+
+            <p><input type="radio" id="Hispanic" name="ethnicity" value="Hispanic">
+            <label for="Hispanic">Hispanic</label></p>
+
+        </fieldset>
+    </div>
+
+    <div class="form3-container">
+        <fieldset>
+        <legend>How Did You Find Us?</legend>
+
+            <p><input type="checkbox" id="SM" name="source[]" value="Social Media">
+            <label for="SM">Social Media</label></p>
+
+            <p><input type="checkbox" id="TV" name="source[]" value="Television">
+            <label for="TV">Televison</label></p>
+
+            <p><input type="checkbox" id="NP" name="source[]" value="Newspaper">
+            <label for="NP">Newspaper</label></p>
+
+            <p><input type="checkbox" id="BB" name="source[]" value="Billboard">
+            <label for="BB">Billboard</label></p>
+
+        </fieldset>
+    </div>
+
+    <div class="form4-container">
+        <fieldset>
+        <legend> Select Age Range</legend>
+
+        <p><label for="agerange" class="hidden">Select Your Age Range</label>
+        <select name="agerange">
+            <option>18-24</option>
+            <option>25-34</option>
+            <option>35-44</option>
+            <option>45-54</option>
+            <option>55+</option>
+        </select>
+        </p>
+        </fieldset>
+    </div>
+
+    <div class="submit-container">
+        <input type="submit" name="submit" value="Submit!">
+    </div>
+
+    </form>
+   </div> 
+</body>
+</html>
